@@ -1,29 +1,18 @@
+.DS_Store
+
 # History files
 .Rhistory
 .Rapp.history
 
 # Session Data files
 .RData
-.RDataTmp
 
 # User-specific files
 .Ruserdata
 
-# Example code in package build process
-*-Ex.R
-
-# Output files from R CMD build
-/*.tar.gz
-
-# Output files from R CMD check
-/*.Rcheck/
-
 # RStudio files
 .Rproj.user/
-
-# produced vignettes
-vignettes/*.html
-vignettes/*.pdf
+*.Rproj
 
 # OAuth2 token, see https://github.com/hadley/httr/releases/tag/v0.3
 .httr-oauth
@@ -38,18 +27,18 @@ vignettes/*.pdf
 
 # R Environment Variables
 .Renviron
-.env
 
-# pkgdown site
-docs/
+# data folder
+posts/data/
+posts/2023-01-12_counting-points-in-shapefiles/data
 
-# translation temp files
-po/*~
+# quarto files
+/.quarto/
+/.luarc.json
 
-# RStudio Connect folder
-rsconnect/
+# python virtual env files
+/venv
+/.venv
+/.vscode
 
-# compiled code 
-src/*.o
-src/*.so
-src/*.dll
+**/*.quarto_ipynb

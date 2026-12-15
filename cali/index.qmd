@@ -1,0 +1,58 @@
+---
+title: "Traveling and Venue"
+subtitle: "Cali and it's Zoo"
+title-block-banner: "#E06E53"
+title-block-banner-color: body
+toc: false
+format: 
+  html: 
+    include-after-body: _footer.html
+freeze: true
+---
+
+<style>
+  d-title {
+    display: none;
+  }
+</style>
+
+:::{.column-page layout="[35,65]" style="margin-left: auto; margin-right: auto;"}
+
+
+# Cali, Colombia
+
+<a href="https://colombia.travel/en/cali">
+![Cali at Colombia Travel portal](images/Cali_salsa.jpg){style="width:60%;margin-left: auto;margin-right: auto;"}
+</a>
+
+Cali, the capital of Valle del Cauca in southwestern Colombia, is best known as the salsa capital of the world and a warm, lively gateway to Pacific culture, cloud forests, and wildlife reserves.  It was founded on July 25, 1536, by Sebastián de Belalcázar, making it one of the oldest cities in the Americas. It is the only large city in Colombia with quick access to the Pacific Ocean and is located 114 km from Buenaventura, the country’s main port at the Pacific.  The average temperature is 24.5 °C (76.1 °F). In the early morning the minimum temperature is between 17 and 24 °C (66 °F) and an average maximum between 30 and 34 °C (86 °F) in the afternoons, the nights are generally cooler, with an average between 21 °C (66 °F) and 24 °C (66 °F).  
+
+
+
+:::
+
+***
+
+:::{.column-page layout="[35,65]" style="margin-left: auto; margin-right: auto;"}
+
+# Cali Zoo
+
+<a href="https://www.zoologicodecali.com.co/">
+![Cali Zoo](images/tapir_cali.jpg){style="width:60%;margin-right: auto;margin-left: auto;"}
+</a>
+
+
+The Cali Zoo is a zoological park founded in 1969, located in the Colombian city of Santiago de Cali. Situated within the municipal forest and along the banks of the Cali River, the park is home to approximately 2,500 animals representing 233 species. The Cali Zoo promotes and carries out various educational, recreational, and research programs to help preserve Colombian biodiversity and raise environmental awareness within society. It received accreditation from the Association of Zoos and Aquariums (AZA) in March 2016.
+
+
+
+
+:::
+
+***
+
+<iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d9122.999770477292!2d-76.5594121!3d3.448113!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e30a5d22362f7f1%3A0x2c05ed4ac5063ab3!2sZool%C3%B3gico%20de%20Cali!5e1!3m2!1ses-419!2sco!4v1797298117278!5m2!1ses-419!2sco" width="600" height="250" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+
+
+
+

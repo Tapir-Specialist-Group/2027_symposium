@@ -1,0 +1,97 @@
+---
+title: "Call for abstracts"
+description: |
+  We invite abstracts for oral and poster presentations on any aspect of tapir biology, ecology, health, and conservation.
+author:
+  - name: "Juliana Vélez"
+#  - name: "Dax Kellie"
+date: "2026-02-01"
+title-block-banner: "#B8573E"
+toc: true
+toc-location: left
+toc-depth: 2
+categories:
+  - Dates 
+  - Call
+  - Abstract
+image: invitacion.png
+freeze: true
+editor_options: 
+  chunk_output_type: console
+---
+
+```{r}
+#| cache: true
+#| include: false
+library(htmltools)
+```
+
+<!-- remove metadata section -->
+
+```{=html}
+<style>
+  #title-block-header.quarto-title-block.default .quarto-title-meta {
+      display: none;
+  }
+</style>
+```
+
+<!-- Author card -->
+
+::::::: author-card
+::: author-card-text
+#### Author
+
+
+[Juliana Vélez ](https://mamiferoscolombia.org/VICCM/about/Juliana_Velez/index.html)
+
+#### Date
+
+01 December 2026
+:::
+
+::::: {.row-b layout-ncol="3" style="margin-left: auto; margin-right: auto; margin-top: auto; margin-bottom: auto;"}
+::: {.author-card-image style="width: auto; height: 120px; margin-right: auto !important;"}
+<img src="images/Juliana_Velez.jpg" style="object-fit: cover; border-radius: 50% !important; width: 200px;"/></img>
+:::
+
+<!-- ::: {.author-card-image style="width: auto; height: 120px; margin-right: auto;"} -->
+<!-- <img src="https://raw.githubusercontent.com/AtlasOfLivingAustralia/ala-labs/main/images/people/dax.jpg" style="object-fit: cover; border-radius: 50% !important; width: 140px;"/></img> -->
+<!-- ::: -->
+:::::
+:::::::
+
+<!------------------------ Post starts here ------------------------>
+
+:::{.callout-tip}
+
+## Call for Abstracts 
+
+:::
+
+We invite abstracts for oral and poster presentations on any aspect of tapir biology, ecology, health,
+and conservation.  
+
+We especially encourage submissions that link research to conservation action. We welcome work
+showing how science is informing management decisions, policy, land-use planning, community
+programs, veterinary practice, or on-the-ground interventions. Our goal is for this symposium to go
+beyond presenting results and to strengthen the bridge between research and practical tapir
+conservation.
+
+## Submission guidelines  
+
+- Submission opens 15 October 2026 and closes on 25 January 2027 [via this online form](https://docs.google.com/forms/d/e/1FAIpQLScm5KssuqYvhC1y9JTbtovvP-4xF6zpIQG9JbpHNCmwAtdxKg/viewform). 
+
+- Abstracts must be written in English, with a maximum of 300 words.  
+- Abstracts will be evaluated by the scientific committee based on scientific quality, relevance to
+tapir conservation, and conservation application.  
+- Poster dimensions: posters must fit the poster boards available at the venue (board size to be
+confirmed). Recommended sizes, in portrait orientation: A0 (84.1 × 118.9 cm), A1 (59.4 × 84.1
+cm), or 36 × 48 inches (91.4 × 121.9 cm). Landscape posters are not recommended.  
+- Presenting authors must register by 31 March 2027 for their presentation to be included in the
+program.  
+- Accepted abstracts will be published in the symposium abstract book.  
+
+
+
+

@@ -1,0 +1,346 @@
+---
+toc: false
+format: 
+  html: 
+    include-in-header: hero-image.html
+    include-after-body: _footer.html
+    sidebar: false
+    anchor-sections: false
+    css: [theme.css, index.css]
+---
+
+```{r}
+#| include: false
+# To change the hero-image:
+
+# open theme.css
+# find the .hero-image section
+```
+
+```{r}
+#| include: false
+library(htmltools)
+source("R/functions.R")
+```
+
+:::{.column-screen}
+:::{.column-body}
+
+# Welcome to Colombia 
+
+The International Tapir Symposium brings together researchers, veterinarians, conservation
+practitioners, zoo professionals, government agencies, and local communities working to conserve
+the world's four tapir species.
+
+Held every three years, it is the main meeting of the IUCN SSC Tapir Specialist Group, a space to
+share new science, strengthen collaborations, and plan coordinated conservation action across Latin
+America and Southeast Asia. This edition places a special emphasis on applied conservation,
+connecting research with practical actions that benefit tapirs across the landscapes where they live,
+from protected areas to farms, plantations, and other human-modified habitats.
+
+The 9th International Tapir Symposium will be hosted by the Zoológico de Cali located in Colombia,
+one of the world's most biodiverse countries and home to three of the four extant tapir species
+including the lowland tapir (_Tapirus terrestris_), the mountain tapir (_Tapirus pinchaque_), and Baird's
+tapir (_Tapirus bairdii_).
+
+
+
+:::
+:::
+
+***
+
+
+:::{.column-screen}
+:::{.column-screen-inset}
+:::{.home-column-image .col-right}
+
+
+
+:::
+
+:::{.home-column-text .col-left}
+
+
+:::
+:::
+
+
+
+:::
+
+
+:::{.column-screen style="background-color:#B8573E;"}
+:::{.column-screen-inset}
+:::{.home-column-image .col-left}
+
+<a href="/news/">
+
+![](images/homepage/noticias.jpg){.home-img}
+
+</a>
+
+:::
+
+:::{.home-column-text .col-right}
+
+<center> <h1 class="heading-home" style="color: #fff;">News</h1>
+<span style = "color: #fff; font-style: italic">Themes, courses and other events</span> 
+</center>
+
+
+```{r, echo = FALSE}
+tags$div(class = "category-row",
+         
+  tags$div( # conferencista
+    class = "category-column",
+    tags$a(href = "news/index.html#category=Program",
+      tags$img(
+        href = "news/index.html#category=Program",
+        src = "images/vectors/Person_circle.svg",
+        style = "color:#fff !important;",
+        class = "category-image honey-white"
+  )),
+  tags$h4(style = "text-align:center;",
+      tags$a(
+        class = "white",
+        href = "news/index.html#category=Program", "Program"))),
+  
+  tags$div( # Fechas
+    class = "category-column",
+    tags$a(href = "news/index.html#category=Dates",
+      tags$img(
+        href = "news/index.html#category=Dates",
+        src = "images/vectors/Calendar_solid.svg",
+        style = "color:#fff !important;",
+        class = "category-image honey-white"
+  )),
+  tags$h4(style = "text-align:center",
+      tags$a(
+        class = "white",
+        href = "news/index.html#category=Dates", "Dates"))),
+  
+  tags$div( # Eventos
+    class = "category-column",
+    tags$a(href = "news/index.html#category=Events",
+      tags$img(
+        href = "news/index.html#category=Events",
+        src = "images/vectors/Event.svg",
+        style = "color:#fff !important;",
+        class = "category-image honey-white"
+  )),
+  tags$h4(style = "text-align:center",
+      tags$a(
+        class = "white",
+        href = "news/index.html#category=Events", "Events")))
+  
+  )
+```
+
+
+
+:::
+:::
+:::
+
+:::{.column-screen}
+:::{.column-screen-inset}
+:::{.home-column-image .col-right}
+<a href="https://docs.google.com/forms/d/e/1FAIpQLScm5KssuqYvhC1y9JTbtovvP-4xF6zpIQG9JbpHNCmwAtdxKg/viewform">
+![](images/homepage/TakingNotesOnAComputer.jpg){.home-img}
+</a>
+
+:::
+
+:::{.home-column-text .col-left}
+
+<center> <h1 class="heading-home">Abstracts</h1>
+
+<span style = "font-style: italic">Abstract Submission Form for the 9th International Tapir Symposium</span>
+
+
+</center>
+
+```{r, echo = FALSE, eval=FALSE}
+tags$div(class = "category-row",
+         
+  # tags$div( 
+  #   class = "category-column",
+  #   style = "width: 50%",
+  #   tags$a(href = "https://docs.google.com/forms/d/e/1FAIpQLScm5KssuqYvhC1y9JTbtovvP-4xF6zpIQG9JbpHNCmwAtdxKg/viewform",
+  #     tags$img(
+  #       href = "https://docs.google.com/forms/d/e/1FAIpQLScm5KssuqYvhC1y9JTbtovvP-4xF6zpIQG9JbpHNCmwAtdxKg/viewform",
+  #       src = "images/vectors/write.svg",
+  #       class = "category-image honey"
+  # )),
+  # tags$h4(style = "text-align:center;",
+  #     tags$a(href = "https://docs.google.com/forms/d/e/1FAIpQLScm5KssuqYvhC1y9JTbtovvP-4xF6zpIQG9JbpHNCmwAtdxKg/viewform", "Send\nAbstract"))),
+  # 
+  
+   tags$div(
+     class = "category-column",
+     style = "width: 50%",
+     tags$a(href = "https://docs.google.com/forms/d/e/1FAIpQLScm5KssuqYvhC1y9JTbtovvP-4xF6zpIQG9JbpHNCmwAtdxKg/viewform",
+       tags$img(
+         href = "https://docs.google.com/forms/d/e/1FAIpQLScm5KssuqYvhC1y9JTbtovvP-4xF6zpIQG9JbpHNCmwAtdxKg/viewform",
+         src = "images/vectors/upload.svg",
+         class = "category-image honey"
+   )),
+   tags$h4(style = "text-align:center;",
+       tags$a(href = "https://docs.google.com/forms/d/e/1FAIpQLScm5KssuqYvhC1y9JTbtovvP-4xF6zpIQG9JbpHNCmwAtdxKg/viewform", "Send\nAbstract"))
+
+  )
+)
+```
+
+
+:::
+:::
+:::
+
+
+:::{.column-screen style="background-color:#B8573E;"}
+:::{.column-screen-inset}
+:::{.home-column-image .col-left}
+
+<a href="https://mamiferoscolombia.org/Membresia/">
+
+![](images/homepage/registration.png){.home-img-transparent}
+
+</a>
+
+<!-- :::{.hexBadges} -->
+
+<!-- <a href="https://labs.ala.org.au/software.html"> -->
+<!-- <img src = "https://raw.githubusercontent.com/AtlasOfLivingAustralia/ala-labs/science-impact-testing/images/hex/galah_logo.png" class = "r1 c0"></img> -->
+<!-- </a> -->
+
+<!-- <a href="https://labs.ala.org.au/software.html"> -->
+<!-- <img src = "https://raw.githubusercontent.com/AtlasOfLivingAustralia/ala-labs/science-impact-testing/images/hex/potions-logo.png" class = "r2 c1" style = "width:265px;"></img> -->
+<!-- </a> -->
+<!-- ::: -->
+
+:::
+
+:::{.home-column-text .col-right}
+
+<center> <h1 class="heading-home" style="color: #fff;">Registration</h1>
+
+<span style = "font-style: italic; color: #fff;">Payment methods: credit card through the online platform and bank transfer.</span>
+
+</center>
+
+```{r, echo = FALSE, eval=FALSE}
+tags$div(class = "category-row",
+  
+  tags$div( 
+    class = "category-column",
+    style = "width: 100%",
+    tags$a(href = "cursos/index.html",
+      tags$img(
+        href = "cursos/index.html",
+        src = "images/vectors/Inscribete.svg",
+        style = "color:#fff !important;",
+        class = "category-image honey-white"
+  )),
+  tags$h4(style = "text-align:center;",
+      tags$a(
+        class = "white",
+        href = "cursos/index.html", "Inscribete"))
+  
+  ))
+```
+
+
+:::
+:::
+:::
+
+
+:::{.column-screen style="background-color:#ffffff;"}
+:::{.column-screen-inset}
+:::{.home-column-image .col-left}
+
+<center> <h1 class="heading-home" style="color: #222322;">Venue and Travel</h1>
+
+<span style = "font-style: italic;">The symposium will be held at the Zoológico de Cali, Carrera 2A Oeste # 14-02, Cali, Colombia</span>
+
+</center>
+
+```{r, echo = FALSE}
+tags$div(class = "category-row",
+  
+  tags$div( 
+    class = "category-column",
+    style = "width: 100%",
+    tags$a(href = "cali/index.html",
+      tags$img(
+        href = "cali/index.html",
+        src = "images/vectors/Location.svg",
+        class = "category-image honey"
+  )),
+  tags$h4(style = "text-align:center;",
+      tags$a(
+        href = "cali/index.html", "Cali, Colombia"))
+  
+  ))
+```
+
+:::
+
+:::{.home-column-text .col-right}
+
+<center>
+<a href="https://www.zoologicodecali.com.co/">
+
+![](images/homepage/Zoologico_de_Cali.jpg){.home-img-transparent width=45% style="border-radius:2%;"}
+
+</a>
+</center>
+
+:::
+:::
+:::
+
+***
+
+:::{.column-screen style="background-color:#fff;"}
+
+:::{.column-page}
+
+<center> <h1>{{< fa earth-americas >}} About TSG</h1> </center>
+
+:::
+
+:::{.column-screen}
+
+
+```{r, echo = FALSE}
+# find icons at https://fontawesome.com/v5.15/icons?d=gallery&p=2
+
+tags$div(class = "values-row",
+         
+create_values_box1(
+  value = "\    We are",
+  icon = "fas fa-book-open",
+  text = "The Tapir Specialist Group (TSG) is a unit of the IUCN (International Union for Conservation of Nature) Species Survival Commission. We conserve biological diversity by stimulating, developing, and executing practical programs to study, save, restore, and manage the four species of tapir and their remaining habitats in Central and South America and Southeast Asia."
+),
+
+create_values_box2(
+  value = "\    Our Mission",
+  icon = "fas fa-dna",
+  text = "Our mission is to conserve biological diversity by promoting, developing, and implementing practical programs to study, protect, restore, and manage the four species of tapir and their remaining habitats in Central and South America and Southeast Asia."
+),
+
+create_values_box3(
+  value = "\    Science based",
+  icon = "far fa-chart-bar",
+  text = "The IUCN/SSC Tapir Specialist Group is a scientific organization founded in 1980 as one of the Specialist Groups of the International Union for the Conservation of Nature (IUCN) Species Survival Commission (SSC). TSG has over 140 members from 28 countries worldwide."
+)
+
+)
+```
+
+:::
+:::
+
