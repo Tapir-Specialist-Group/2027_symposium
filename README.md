@@ -2,6 +2,8 @@
 
 [https://tapir-specialist-group.github.io/2027_symposium](https://tapir-specialist-group.github.io/2027_symposium)
 
+![International Tapir Symposium](twitter-card-preview-small.png)
+
 This is the GitHub repository for the International Tapir Symposium 2027 website. 
 
   *  **News**: 
