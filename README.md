@@ -1,12 +1,12 @@
-# VICCM <a href="https://www.mamiferoscolombia.org/VICCM/"><img class = "rounded" src="twitter-card-preview_frog-small.png" align="right" style="margin: 20px 10px 20px 10px;" alt="" height="200"/></a>
+# International Tapir Symposium 2027<a href="https://tapir-specialist-group.github.io/2027_symposium/"><img class = "rounded" src="twitter-card-preview_frog-small.png" align="right" style="margin: 20px 10px 20px 10px;" alt="" height="200"/></a>
 
-[https://www.mamiferoscolombia.org/VICCM/](https://www.mamiferoscolombia.org/VICCM/)
+[https://tapir-specialist-group.github.io/2027_symposium](https://tapir-specialist-group.github.io/2027_symposium)
 
-This is the GitHub repository for the VICCM website. 
+This is the GitHub repository for the International Tapir Symposium 2027 website. 
 
-  *  **Noticias**: 
-  *  **Cursos**: 
-  *  **Sede**: 
-  *  **Simposios**: 
+  *  **News**: 
+  *  **Themes**: 
+  *  **Cali**: 
+
 
 Cloned and Build on top of the amazing website of [ALA Labs](https://labs.ala.org.au/)
