@@ -1,1 +1,1 @@
-Sitemap: https://tapirs.org/international-tapir-symposium/2027/sitemap.xml
+Sitemap: https://tapir-specialist-group.github.io/2027_symposium/sitemap.xml

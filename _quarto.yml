@@ -17,7 +17,7 @@ website:
     image: twitter-card-preview-small.png
     image-alt: "Cali, Colombia"
     card-style: summary_large_image
-  site-url: https://tapirs.org/international-tapir-symposium/2027
+  site-url: https://tapir-specialist-group.github.io/2027_symposium/
   favicon: images/favicon.ico
   draft-mode: unlinked
   navbar:
