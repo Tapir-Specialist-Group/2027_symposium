@@ -9,4 +9,4 @@ This is the GitHub repository for the International Tapir Symposium 2027 website
   *  **Cali**: 
 
 
-Cloned and Build on top of the amazing website of [ALA Labs](https://labs.ala.org.au/)
+Cloned and built on top of the amazing website of [ALA Labs](https://labs.ala.org.au/)
