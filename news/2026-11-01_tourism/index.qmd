@@ -1,0 +1,120 @@
+---
+title: "Tourist Experiences"
+description: |
+  This guide brings together cultural experiences in the city and nature experiences in the surrounding area.
+author:
+  - name: "Carlos Galvis"
+#  - name: "Dax Kellie"
+date: "2026-10-26"
+title-block-banner: "#B8573E"
+toc: true
+toc-location: left
+toc-depth: 2
+categories:
+  - Tourism
+  - Attractions 
+  - Visiting 
+image: images/tourist.png
+freeze: true
+editor_options: 
+  chunk_output_type: console
+---
+
+```{r}
+#| cache: true
+#| include: false
+library(htmltools)
+```
+
+<!-- remove metadata section -->
+
+```{=html}
+<style>
+  #title-block-header.quarto-title-block.default .quarto-title-meta {
+      display: none;
+  }
+</style>
+```
+
+<!-- Author card -->
+
+::::::: author-card
+::: author-card-text
+#### Author
+
+
+[Carlos Galvis](https://mamiferoscolombia.org/VICCM/about/Diego_Lizcano/index.html)
+
+#### Date
+
+26 Enero 2026
+:::
+
+::::: {.row-b layout-ncol="3" style="margin-left: auto; margin-right: auto; margin-top: auto; margin-bottom: auto;"}
+::: {.author-card-image style="width: auto; height: 120px; margin-right: auto !important;"}
+<img src="images/Diego_Lizcano.jpg" style="object-fit: cover; border-radius: 50% !important; width: 200px;"/></img>
+:::
+
+<!-- ::: {.author-card-image style="width: auto; height: 120px; margin-right: auto;"} -->
+<!-- <img src="https://raw.githubusercontent.com/AtlasOfLivingAustralia/ala-labs/main/images/people/dax.jpg" style="object-fit: cover; border-radius: 50% !important; width: 140px;"/></img> -->
+<!-- ::: -->
+:::::
+:::::::
+
+<!------------------------ Post starts here ------------------------>
+
+:::{.callout-tip}
+
+During your stay in Cali, we invite you to explore the city and the biodiversity of Valle del Cauca. This guide brings together cultural experiences in the city and nature experiences in the surrounding area.
+
+:::
+
+
+
+## Experiences in Cali 
+
+### Historic Center of Cali
+Stories in the heart of the city. Walking through the city center means encountering part of Cali’s history among squares, churches, traditional buildings, and bustling streets. A great way to get to know the city, its architecture, and its daily life.
+
+### San Antonio
+A neighborhood to stroll at your own pace. One of Cali’s most traditional and charming neighborhoods. Its streets, houses, small shops, restaurants, and cultural spaces invite you to walk and discover a calm, colorful city full of stories.
+
+### Cristo Rey
+Cali from above. One of the city’s most iconic places. From the mountain, Cristo Rey offers a privileged view of Cali and the surrounding valley, combining landscape, nature, and one of the city’s most recognized symbols.
+
+## Galería Alameda
+Flavors, colors, and diversity. Visiting a market is a way to experience the diversity of the region through its fruits, foods, aromas, and people. A simple experience to see another side of Cali and discover some of the flavors of the Pacific and Valle del Cauca.
+
+
+### Salsa Museum (Museo de la Salsa)
+The history of Cali told to the rhythm of salsa. A space to discover why salsa is part of Cali’s identity. Through photographs, memorabilia, music, and stories, the museum introduces the artists, orchestras, and moments that helped make Cali one of the great salsa capitals of the world.
+
+
+### Ecoparque Pance
+An encounter with the river and nature. Just minutes from the city, Pance offers a landscape of river, forest, and mountains, ideal for enjoying the outdoors. The eco-park is a place to walk, relax by the water, and discover one of the most traditional natural spaces for people from Cali.
+
+## Nature experiences near Cali
+
+### Bosque de Niebla Birding & Nature (Km 18)
+
+Half day | Birdwatching and cloud forest.  
+
+- Hummingbird and Andean bird watching.
+- Cloud forest interpretation.
+- Nature and biodiversity photography.
+- Specialized guided tours available.
+An excellent experience for naturalists and birdwatching enthusiasts.
+[Portfolio here](https://drive.google.com/file/d/1TprnGD-vxs34TyF8jLGAmU16bvv0MWzP/view)
+
+
+### Finca Alejandría – Hummingbird Paradise
+3–4 hours | Hummingbird watching and photography - Top destination
+
+• Location: Km 18, Cali–Buenaventura road, La Elvira sector.
+• Distance: approximately 35–40 minutes from Cali.
+• Main activity: bird watching and photography, especially hummingbirds.
+• Ecosystem: cloud forest of the Western Andes (Cordillera Occidental).
+[Website](https://fincalejandria.jimdofree.com/)
+
+
+

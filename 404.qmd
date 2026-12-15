@@ -1,5 +1,5 @@
 ---
-title: "<span style='text-align:center;'> Pagina no Encontrada </span>"
+title: "<span style='text-align:center;'> Page Not Found </span>"
 title-block-banner: "#B8573E"
 toc: false
 format: 
@@ -10,7 +10,7 @@ freeze: true
 
 :::{style="text-align:center;"}
 
-Tal vez hemos movido algo, sin embargo **todo el contenido aun esta acá!** <br>(solo que tal vez ahora se llama diferente) 
+We may have moved some things around, but **all the content is still here!** <br>(it might just have a different name now)
 
 :::
 
@@ -28,6 +28,6 @@ Tal vez hemos movido algo, sin embargo **todo el contenido aun esta acá!** <br>
 
 :::{style="text-align:center;"}
 
-¡No te pierdas nada! Para encontrar lo que buscas, regresa a la [Página de inicio](https://mamiferoscolombia.org/VICCM/) y explora los enlaces. Tambien puedes usar 🔍 (la lupa) de la esquina superior derecha para buscar.
+Don’t miss a thing! To find what you’re looking for, head back to the [home page](https://mamiferoscolombia.org/VICCM/) and explore the links. You can also use the 🔍 (magnifying glass) icon in the top-right corner to search.
 
 :::
